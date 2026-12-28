@@ -5,17 +5,17 @@ import files. Free to use, share and change under [CC BY-SA 4.0](LICENSE).
 
 | Level | Words | CSV | Anki | Word pages |
 |---|---:|---|---|---|
-| HSK 1 | 509 | [hsk-1.csv](csv/hsk-1.csv) | [hsk-1.txt](anki/hsk-1.txt) | [HSK 1 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/1/) |
-| HSK 2 | 750 | [hsk-2.csv](csv/hsk-2.csv) | [hsk-2.txt](anki/hsk-2.txt) | [HSK 2 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/2/) |
-| HSK 3 | 953 | [hsk-3.csv](csv/hsk-3.csv) | [hsk-3.txt](anki/hsk-3.txt) | [HSK 3 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/3/) |
-| HSK 4 | 972 | [hsk-4.csv](csv/hsk-4.csv) | [hsk-4.txt](anki/hsk-4.txt) | [HSK 4 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/4/) |
-| HSK 5 | 1,059 | [hsk-5.csv](csv/hsk-5.csv) | [hsk-5.txt](anki/hsk-5.txt) | [HSK 5 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/5/) |
-| HSK 6 | 1,124 | [hsk-6.csv](csv/hsk-6.csv) | [hsk-6.txt](anki/hsk-6.txt) | [HSK 6 word list](https://ouro-apps.vercel.app/hanzi-cards/hsk/6/) |
-| All six | 5,367 | [hsk-1-6.csv](csv/hsk-1-6.csv) | [hsk-1-6.txt](anki/hsk-1-6.txt) | [All word lists](https://ouro-apps.vercel.app/hanzi-cards/hsk/) |
+| HSK 1 | 509 | [hsk-1.csv](csv/hsk-1.csv) | [hsk-1.txt](anki/hsk-1.txt) | [HSK 1 word list](https://ouro.llc/hanzi-cards/hsk/1/) |
+| HSK 2 | 750 | [hsk-2.csv](csv/hsk-2.csv) | [hsk-2.txt](anki/hsk-2.txt) | [HSK 2 word list](https://ouro.llc/hanzi-cards/hsk/2/) |
+| HSK 3 | 953 | [hsk-3.csv](csv/hsk-3.csv) | [hsk-3.txt](anki/hsk-3.txt) | [HSK 3 word list](https://ouro.llc/hanzi-cards/hsk/3/) |
+| HSK 4 | 972 | [hsk-4.csv](csv/hsk-4.csv) | [hsk-4.txt](anki/hsk-4.txt) | [HSK 4 word list](https://ouro.llc/hanzi-cards/hsk/4/) |
+| HSK 5 | 1,059 | [hsk-5.csv](csv/hsk-5.csv) | [hsk-5.txt](anki/hsk-5.txt) | [HSK 5 word list](https://ouro.llc/hanzi-cards/hsk/5/) |
+| HSK 6 | 1,124 | [hsk-6.csv](csv/hsk-6.csv) | [hsk-6.txt](anki/hsk-6.txt) | [HSK 6 word list](https://ouro.llc/hanzi-cards/hsk/6/) |
+| All six | 5,367 | [hsk-1-6.csv](csv/hsk-1-6.csv) | [hsk-1-6.txt](anki/hsk-1-6.txt) | [All word lists](https://ouro.llc/hanzi-cards/hsk/) |
 
 Every word also has its own page, with pinyin, its characters, related words and, for many, an example sentence
-from a children's storybook: `https://ouro-apps.vercel.app/hanzi-cards/words/<word>/`, for example
-[学习](https://ouro-apps.vercel.app/hanzi-cards/words/学习/). The pages have a search box that takes characters,
+from a children's storybook: `https://ouro.llc/hanzi-cards/words/<word>/`, for example
+[学习](https://ouro.llc/hanzi-cards/words/学习/). The pages have a search box that takes characters,
 pinyin with or without tones, or English.
 
 ## What is in the files
@@ -61,7 +61,7 @@ Found a wrong meaning or reading? Open an issue.
 
 ## About Hanzi Cards
 
-The lists come from [Hanzi Cards](https://ouro-apps.vercel.app/hanzi-cards/), a free iPhone app by Ouro that
+The lists come from [Hanzi Cards](https://ouro.llc/hanzi-cards/), a free iPhone app by Ouro that
 teaches every one of these words on spaced-repetition flashcards with pinyin and audio, then 28 illustrated
 storybooks and 12 Tang poems that teach each page's words before you read it. No account, no ads. On the App Store:
 search “Hanzi Cards: Learn Mandarin”, or [open it on the App Store](https://apps.apple.com/app/id6832296387).
